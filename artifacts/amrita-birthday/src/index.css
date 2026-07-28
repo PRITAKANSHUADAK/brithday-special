@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Dancing+Script:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+:root, .dark {
+  --background: #16213e;
+  --foreground: #E6E6FA;
+  
+  --primary: #9370DB;
+  --primary-foreground: #ffffff;
+  
+  --secondary: #FF69B4;
+  --secondary-foreground: #1a1a2e;
+  
+  --accent: #FFD700;
+  --accent-foreground: #1a1a2e;
+  
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+
+  --card: #1a1a2e;
+  --card-foreground: #E6E6FA;
+  
+  --border: #8A2BE2;
+  --input: #1a1a2e;
+  --ring: #8A2BE2;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+.font-display { font-family: 'Cinzel', serif; }
+.font-cursive { font-family: 'Dancing Script', cursive; }
+.font-sans { font-family: 'Inter', sans-serif; }
+
+.glow-text {
+  text-shadow: 0 0 10px rgba(147, 112, 219, 0.7), 0 0 20px rgba(147, 112, 219, 0.5);
+}
+.glow-gold {
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.7), 0 0 20px rgba(255, 215, 0, 0.5);
+}

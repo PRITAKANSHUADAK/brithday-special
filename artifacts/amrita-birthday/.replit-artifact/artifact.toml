@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Amrita's Birthday Website"
+version = "1.0.0"
+id = "artifacts/amrita-birthday"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25961
+
+[services.development]
+run = "pnpm --filter @workspace/amrita-birthday run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/amrita-birthday", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/amrita-birthday/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25961"
+BASE_PATH = "/"

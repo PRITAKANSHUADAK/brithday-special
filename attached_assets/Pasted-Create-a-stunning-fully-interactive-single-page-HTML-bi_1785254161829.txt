@@ -1,0 +1,117 @@
+Create a stunning, fully interactive, single-page HTML birthday website for my sister Amrita. The website must be a complete, self-contained HTML file with embedded CSS and JavaScript. Do not use external dependencies except for CDNs if absolutely necessary.
+
+## THEME & VIBES
+- Primary theme: Brother-Sister Bond — warm purples (#8A2BE2, #9370DB, #E6E6FA), soft lavenders, and royal blues mixed with warm sibling warmth.
+- Secondary theme: Cute & Loving Sibling Love — soft pinks, lavender, and warm yellows mixed with the purple palette.
+- Overall mood: Dark mode base with glowing neon accents, floating particles, and dreamy animations.
+- The vibe should feel like a protective, loving brother celebrating his sister's special day.
+
+## HERO SECTION — "DIGITAL BOUQUET"
+- On load, start with a dark screen with the text "Click anywhere to plant a flower for Amrita..." in elegant glowing gold text.
+- When the user clicks/taps anywhere on the screen, procedurally generate beautiful flowers (lilies, tulips, sunflowers, roses) using HTML5 Canvas or CSS animations.
+- Each flower should grow from the bottom with a smooth stem-drawing animation, then bloom with petal-opening animation.
+- Flowers should sway gently as if in a breeze (CSS keyframe animation).
+- After 7-8 clicks, the flowers form a full bouquet at the bottom of the screen.
+- Add floating fireflies/particles and a subtle purple galaxy background gradient.
+- Once the bouquet is complete, fade to the next section after 3 seconds.
+
+## SECTION 2 — PASSWORD GATE
+- A sleek login card appears with: "Enter the password to unlock Amrita's surprise"
+- Password field with a "Continue" button.
+- The correct password is: 2608
+- If wrong password: shake animation + "Nice try, but you're not family!" message.
+- Correct password reveals the next section with a smooth zoom-in transition.
+
+## SECTION 3 — INTERACTIVE YES/NO
+- Cute pastel yellow-lavender striped background with floating stars.
+- A cute animated teddy bear (CSS/SVG animated) holding a small purple heart appears.
+- Text: "Hey Amrita! Your brother made something special... do you wanna see it?"
+- Two buttons: "YES" and "NO"
+- If "NO" is clicked: show a funny/cute angry reaction — teddy bear pouts, text says "SERIOUSLY!? How dare you say no to your brother hmph" with a "Go back" button that returns to the question.
+- If "YES" is clicked: teddy bear dances happily, confetti bursts, and text says "That's my sister!" with a "Click to continue" button.
+
+## SECTION 4 — HAPPY BIRTHDAY SPLASH
+- A grand "HAPPY BIRTHDAY AMRITA" text in 3D floating letters with purple-gold gradient, bouncing animation.
+- Below it: a vintage polaroid-style photo frame (CSS styled) with a placeholder image. REPLACE THIS PLACEHOLDER WITH AMRITA'S PHOTO.
+- Beside it: an animated teddy bear wearing a party hat and holding a birthday cake with flickering candle flame (CSS animation).
+- Floating balloons (purple, gold, pink) rising slowly in background.
+- A "Next" button at bottom right.
+
+## SECTION 5 — MEMORY LANE (Interactive Gallery)
+- Background: soft purple-pink gradient with twinkling stars.
+- Title: "Moments With My Sister"
+- A Google Photos-style grid layout with 6 photo slots using placeholder images from placehold.co. REPLACE EACH PLACEHOLDER WITH ACTUAL PHOTOS OF AMRITA AND ME.
+- Each photo card has a hover effect: lifts up, glows purple shadow, and shows a small heart animation.
+- When clicked, photo opens in a beautiful lightbox modal with a sibling love caption area below.
+- Add a cute teddy bear mascot at the bottom corner holding a "Sister Memories" sign.
+
+## SECTION 6 — SECRET ITEMS
+- Title: "Click on each item to open your surprises, Amrita"
+- Three interactive items centered on screen:
+  1. A vintage camera icon — when clicked, opens the Memory Gallery (Section 5).
+  2. A purple envelope with a heart seal — when clicked, opens a beautiful handwritten-style brother's letter (Section 7).
+  3. A cassette tape with "Our Song" label — when clicked, opens a custom music player (Section 8).
+- Each item has a gentle floating hover animation and glows on hover.
+- A "Next" button appears only after all three items have been explored.
+
+## SECTION 7 — BROTHER'S LOVE LETTER
+- Opened envelope animation: envelope flaps open, a paper slides out and unfolds.
+- Beautiful cursive/handwritten font text with purple ink color.
+- Message structure:
+  - "Happy Birthday, My Dear Sister Amrita"
+  - 3-4 heartfelt paragraphs about growing up together, childhood memories, fights and love, and how proud he is of her.
+  - Include subtle references to their shared memories and inside jokes.
+  - End with: "No matter where life takes us, I'll always have your back. Your brother, forever."
+- Animated teddy bear wearing glasses at the bottom, reading the letter.
+- Decorative flower corners and falling petal animation.
+
+## SECTION 8 — MUSIC DEDICATION PLAYER
+- A retro cassette player UI with spinning reels animation (CSS).
+- Song title display: "For My Sister Amrita" or "Our Sibling Anthem".
+- Play/Pause button that actually toggles a visual equalizer animation.
+- Lyrics display area that shows heartfelt sibling lyrics line by line with fade-in effect.
+- Background: warm golden-yellow with purple wave animations.
+- A small equalizer bar animation (purple bars bouncing).
+- BACKGROUND MUSIC: Add an HTML5 audio element with autoplay (muted by default, user can unmute). REPLACE THE AUDIO SRC WITH THE SONG FILE THE USER WILL PROVIDE.
+
+## SECTION 9 — SCIENCE/STEM & PCB EASTER EGG
+- A hidden "Our Bond" section accessible from a small circuit-board icon in the corner.
+- Title: "Our Sibling Bond = The Perfect Circuit"
+- Animated PCB (Printed Circuit Board) traces drawing themselves on screen (SVG path animation).
+- The circuit traces form a heart shape at the center.
+- Text: "Like electrons in a circuit, our bond has no resistance. You complete my circuit, sis"
+- Small science puns: "You're the proton to my electron", "Our bond has infinite conductivity".
+- Background: dark green PCB color with glowing copper traces and purple LED lights that blink.
+
+## SECTION 10 — TEDDY BEAR FINALE & BIRTHDAY MESSAGE
+- Full-screen section with a large, adorable animated teddy bear (CSS/SVG) holding a giant purple heart.
+- Teddy bear has a cute blinking animation and breathes gently (scale animation).
+- Text above teddy: "May all the good things you've been waiting for finally find you this year, Amrita"
+- Below that: "Happy Birthday, Amrita. You're my sister, my friend, my forever partner-in-crime."
+- FINAL SIGNATURE: At the very bottom, in elegant glowing gold cursive text, display: "Happy Birthday Amrita — With all my love, your brother Pritakanshu Adak"
+- Background: dreamy purple-pink gradient with floating hearts, stars, and gentle snowfall effect.
+- Final button: "Replay" to start the entire experience again.
+
+## GLOBAL ANIMATIONS & EFFECTS
+- Smooth scroll between sections (use scroll-behavior or JS smooth scroll).
+- Page transitions: fade, slide, or zoom effects between each section.
+- Cursor trail: small purple hearts or stars follow the mouse pointer.
+- Background music autoplay capability (muted by default, user can unmute). REPLACE AUDIO SRC WITH PROVIDED SONG.
+- Confetti burst on every "YES" and birthday reveal.
+- Responsive design — must look perfect on mobile and desktop.
+- All animations must be smooth 60fps using CSS transforms and opacity.
+
+## PHOTO/VIDEO PLACEHOLDERS
+- Use placeholder image URLs from placehold.co for all photo slots.
+- Clearly comment in the code: REPLACE WITH AMRITA'S PHOTO and REPLACE WITH BACKGROUND SONG FILE.
+- For the polaroid frame in Section 4, comment: INSERT AMRITA'S BIRTHDAY PHOTO HERE.
+- For the 6 gallery photos in Section 5, comment each slot: MEMORY PHOTO 1 through MEMORY PHOTO 6.
+
+## COLOR PALETTE (Strictly use these)
+- Royal Purple: #8A2BE2, #9370DB, #E6E6FA
+- Soft Pink: #FFB6C1, #FF69B4
+- Warm Gold: #FFD700, #FFA500
+- PCB Green: #2E8B57, #006400
+- Dark Base: #1a1a2e, #16213e
+
+Make this feel like a premium, heartfelt digital gift that combines coding artistry with emotional storytelling of a brother-sister bond. Every interaction should feel magical and personalized. The code must be clean, well-commented, and fully functional as a single HTML file.
