@@ -7,12 +7,12 @@ export function HeroSection({ onComplete }: { onComplete: () => void }) {
   const [flowers, setFlowers] = useState<{x: number, y: number, id: number, type: number}[]>([]);
   
   const handleClick = (e: React.MouseEvent) => {
-    if (flowers.length >= 8) return;
+    if (flowers.length >= 4) return;
     setFlowers([...flowers, { x: e.clientX, y: e.clientY, id: Date.now(), type: Math.floor(Math.random() * 4) }]);
   };
 
   useEffect(() => {
-    if (flowers.length >= 7) {
+    if (flowers.length >= 4) {
       const t = setTimeout(onComplete, 3000);
       return () => clearTimeout(t);
     }
@@ -26,7 +26,7 @@ export function HeroSection({ onComplete }: { onComplete: () => void }) {
         className="absolute top-1/4 left-0 w-full text-center pointer-events-none px-4"
       >
         <h1 className="font-display text-4xl md:text-6xl text-accent glow-gold mb-4">Click anywhere to plant a flower for Amrita...</h1>
-        <p className="font-sans text-secondary text-xl">({flowers.length}/7 flowers planted)</p>
+        <p className="font-sans text-secondary text-xl">({flowers.length}/4 flowers planted)</p>
       </motion.div>
 
       {flowers.map(f => (
@@ -66,7 +66,7 @@ export function PasswordGate({ onComplete }: { onComplete: () => void }) {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (pwd === '2608') {
+    if (pwd === '3007') {
       onComplete();
     } else {
       setError(true);
@@ -180,12 +180,12 @@ export function BirthdaySplash({ onComplete }: { onComplete: () => void }) {
          ))}
       </div>
 
-      <div className="flex flex-wrap justify-center max-w-4xl mb-12 z-10 px-4">
+      <div className="flex flex-nowrap justify-center mb-12 z-10 px-4 w-full">
         {letters.map((char, i) => (
           <motion.span
             key={i}
             initial={{ opacity: 0, y: 50 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.1, type: "spring" }}
-            className={`font-display text-4xl md:text-7xl font-bold ${char === ' ' ? 'w-4 md:w-8' : ''} bg-clip-text text-transparent bg-gradient-to-br from-primary to-accent inline-block`}
+            className={`font-display text-2xl sm:text-4xl md:text-6xl font-bold ${char === ' ' ? 'w-2 sm:w-3 md:w-5 shrink-0' : 'shrink-0'} bg-clip-text text-transparent bg-gradient-to-br from-primary to-accent inline-block`}
             style={{ textShadow: '0 5px 15px rgba(138,43,226,0.3)' }}
           >
             {char}
