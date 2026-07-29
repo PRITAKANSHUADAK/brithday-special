@@ -132,13 +132,18 @@ function LoveLetter({ onClose }: { onClose: () => void }) {
           <div className="absolute top-4 left-4 text-primary opacity-20"><Sparkles size={48}/></div>
           <div className="absolute bottom-4 right-4 text-secondary opacity-20"><Sparkles size={48}/></div>
           
-          <h3 className="font-cursive text-4xl text-primary mb-6">Happy Birthday, My Dear Sister Amrita,</h3>
+          <h3 className="font-cursive text-4xl text-primary mb-6">Happy Birthday, Amrita! 🎉💙</h3>
           <div className="font-cursive text-2xl space-y-6 leading-relaxed">
-            <p>From the moment we started sharing this life together, you have been my greatest gift. Through every childhood argument, every shared secret, and every laugh that made our stomachs hurt, you've been my constant.</p>
-            <p>I am so incredibly proud of the person you are becoming. Your strength, your kindness, and that dramatic flair that only you can pull off — it all makes you so wonderfully unique.</p>
-            <p>I know I don't say it enough, but having you as my sister is something I treasure every single day. You are my first friend and my forever partner-in-crime.</p>
-            <p>No matter where life takes us, I want you to know one thing for certain: I will always have your back. I will always be here for you.</p>
-            <p className="text-right mt-8 font-bold text-primary">Your brother, forever,<br/>Pritakanshu Adak</p>
+            <p>Dear Amrita,</p>
+            <p>Wishing you a very Happy Birthday! 🎂✨</p>
+            <p>May God bless you with good health, endless happiness, success, and countless beautiful memories. I hope every dream you have comes true and that you always have reasons to smile.</p>
+            <p>Meeting you during my first year was truly a wonderful experience. Even though you're my junior, you've always felt like a younger sister to me. Your kind heart, humble nature, positive attitude, and the way you treat everyone with respect make you a genuinely special person. People like you are rare, and I hope you never lose these beautiful qualities.</p>
+            <p>On your special day, I just want you to know that I'll always wish the best for you. Keep believing in yourself, keep working hard, and never stop chasing your dreams. I have no doubt that you'll achieve great things in life.</p>
+            <p>No matter where life takes us, remember that you'll always have an elder brother who genuinely cares about your happiness and well-being. Whenever you need support, advice, or even someone to listen, I'll always be there for you.</p>
+            <p>Thank you for being such a wonderful person. Stay kind, stay humble, keep smiling, and continue spreading positivity wherever you go.</p>
+            <p>Once again, Happy Birthday, Little Sister! 🥳🎈</p>
+            <p>May this new year of your life be filled with love, laughter, peace, and countless blessings.</p>
+            <p className="text-right mt-8 font-bold text-primary">With lots of love and best wishes,<br/>Your Elder Brother,<br/>Pritakanshu Adak ❤️</p>
           </div>
           <div className="mt-8 flex justify-center"><TeddyBear emotion="reading" className="w-32 h-32" /></div>
         </motion.div>
